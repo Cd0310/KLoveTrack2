@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@color/background_soft">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Configuration Profil Étudiant ⚙️"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/primary_romance"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Nom de l'Étudiant (Créateur) :" android:textStyle="bold" android:textColor="@color/text_dark"/>
+    <EditText android:id="@+id/edtUsername" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Votre nom complet" android:layout_marginBottom="16dp"/>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Thématique retenue :" android:textStyle="bold" android:textColor="@color/text_dark"/>
+    <EditText android:id="@+id/edtTheme" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Ex: Romances / K-Dramas"/>
+
+    <Button
+        android:id="@+id/btnSaveSettings"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Enregistrer mes données"
+        android:backgroundTint="@color/primary_romance"
+        android:textColor="@color/white"
+        android:layout_marginTop="32dp"/>
+</LinearLayout>
